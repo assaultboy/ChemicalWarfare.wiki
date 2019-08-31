@@ -20,3 +20,34 @@ By default this gas is pink, however this may be changed via CBA settings.
 ***
 
 # Mission Makers
+## Chemical Types
+### CS Gas
+Type: `0`  
+Protection Level Required: `0`
+
+### Asphyxiant
+Type: `1`  
+Protection Level Required: `1`
+
+### Nerve Agent
+Type: `2`  
+Protection Level Required: `2`
+
+## Spawning Gas
+To spawn gas via script use the function `CBRN_fnc_spawnMist` with the following parameters:  
+* Position: The position to spawn the gas at
+* Radius: The radius of the gas cloud (This is only for the horizontal spread)
+* Type: The type of gas to spawn (See chemical types above)
+* Vertical Spread: The vertical radius of the gas cloud (OPTIONAL, default is 2)
+* Thickness: Multiplier to apply to the thickness of the cloud (Eg. lower is more sparse) (OPTIONAL, default is 1)
+
+Example:
+```sqf
+[
+    getPos player, //Spawn at the players location
+    5, //10 meters wide
+    0, //Spawn CS gas
+    1.5, //Make the cloud 3m tall
+    0.1 //Make the cloud sparse
+] call CBRN_fnc_spawnMist;
+```
