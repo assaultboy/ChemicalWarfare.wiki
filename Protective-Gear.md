@@ -1,6 +1,6 @@
 # Users
-There are two basic types of protective gear. Protective masks (Promask / Gas Mask) and Suits (MOPP / CBRN). Note that some variants of these may come with hoods. This will be reflected by the actual model. If you can see the neck, it does not have a hood.
-When wearing a mask, there will be a obstructive overlay placed on screen.
+There are two basic types of protective gear. Protective masks (Promask / Gas Mask) and Suits (MOPP / CBRN). Note that some variants of these may come with hoods. This will be reflected by the actual model. If you can see the neck, it does not have a hood.  
+When wearing a mask, there will be a obstructive overlay placed on screen.  
 
 ***
 
