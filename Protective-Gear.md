@@ -20,3 +20,15 @@ CBRN_protectionLevel = 1 + 2; //Most gasmasks
 CBRN_protectionLevel = 4 + 8; //A suit with a hood
 CBRN_protectionLevel = 1 + 2 + 4 + 8; //Protects everything
 ```
+
+To determine the level of protection a unit currently has, use the `CBRN_fnc_getProtectionLevel` function (Note the unit does NOT have to be local). This will return a number from -1 to 2 with the following values:
+```
+-1 : Unit has no protection
+ 0 : Unit is protected against CS gas
+ 1 : Unit is protected against asphyxiants
+ 2 : Unit is protected against nerve agent
+```
+Example:
+```sqf
+player call CBRN_fnc_getProtectionLevel
+```
