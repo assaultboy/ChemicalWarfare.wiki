@@ -7,7 +7,7 @@ When wearing a mask, there will be a obstructive overlay placed on screen.
 # Mission Makers / Mod Makers
 Protective gear is defined in the config files, as such it is not possible to define new gear in a mission file.
 All masks are defined in cfgGoggles and all suits are defined in cfgWeapons.
-The levels of protection a piece of gear offers are based on the `CBRN_protectionLevel` value which is  flag byte with the following values:  
+The levels of protection a piece of gear offers are based on the `CBRN_protectionLevel` value which is a flag byte with the following values:  
 ```
 1 - Covers mouth/eyes (Ie protects against CS gas)
 2 - Has filter (Ie protects against Asphyxiants)
