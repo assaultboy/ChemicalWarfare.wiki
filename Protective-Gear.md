@@ -32,3 +32,11 @@ Example:
 ```sqf
 player call CBRN_fnc_getProtectionLevel
 ```
+You can also detect when a units protection level changes by listening for the local CBA event `CBRN_unitProtectionLevelChanged`:
+```sqf
+["CBRN_unitProtectionLevelChanged", {
+    params ["_unit", "_protectionLevel"];
+
+    //Your code here
+}] call CBA_fnc_addEventHandler;
+```
