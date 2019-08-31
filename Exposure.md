@@ -1,4 +1,4 @@
-# User
+# Users
 All gases cause similar effects on units. The only appreciable difference is the speed/permanence of the effects.
 When actively exposed, units will experience blurred vision, coughing, and AI will experience a significant drop in skill.
 After exposure these will persist (Except for CS Gas). The severity of these effects will depend on the amount of exposure the unit experiences (Ie. Short exposure means less severe side effects).
